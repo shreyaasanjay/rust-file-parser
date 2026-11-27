@@ -1,3 +1,4 @@
+
 Build Instructions:
 
 cargo build --release
@@ -15,6 +16,3 @@ The hash map stores each unique word with a list of its starting positions. The 
 
 Memory limitation:
 I used read_to_string to load the entire input file and stores every word's starting positions in memory. It requires enough memory for both the input and the word index. Therefore, files that exceed that available memory will not run. 
-
-AI Usage:
-No AI was used to complete this assignment.
